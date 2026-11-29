@@ -1,152 +1,152 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T10:31:56.533Z",
+  "generatedAt": "2026-11-29T19:21:07.237Z",
   "observations": {
-    "fetchedAt": "2026-11-29T10:31:56.533Z",
-    "lastAttemptAt": "2026-11-29T10:31:56.533Z",
+    "fetchedAt": "2026-11-29T19:21:07.237Z",
+    "lastAttemptAt": "2026-11-29T19:21:07.237Z",
     "status": "ok",
     "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/index.php",
-    "observedAt": "2026-11-29T10:00:00.000Z",
-    "issuedAt": "2026-11-29T10:14:00.000Z",
+    "observedAt": "2026-11-29T19:00:00.000Z",
+    "issuedAt": "2026-11-29T19:21:00.000Z",
     "sourceFormat": "html",
     "stations": [
       {
         "id": "13067",
         "name": "Palić",
         "temperature": 0,
-        "pressure": 1023.1,
-        "windSpeed": null,
-        "windDirection": null,
-        "humidity": 93,
-        "condition": "Oblačno",
-        "apparentTemperature": 0
+        "pressure": 1024.1,
+        "windSpeed": 1,
+        "windDirection": "E",
+        "humidity": 100,
+        "condition": null,
+        "apparentTemperature": -1
       },
       {
         "id": "13160",
         "name": "Sombor",
-        "temperature": 1,
-        "pressure": 1024.9,
-        "windSpeed": 2,
-        "windDirection": "ESE",
+        "temperature": 0,
+        "pressure": 1025.4,
+        "windSpeed": 3,
+        "windDirection": "E",
         "humidity": 100,
         "condition": "Sumaglica",
-        "apparentTemperature": -1
+        "apparentTemperature": -4
       },
       {
         "id": "13168",
         "name": "Novi Sad",
-        "temperature": 1,
-        "pressure": 1024.8,
-        "windSpeed": 4,
-        "windDirection": "ESE",
-        "humidity": 75,
+        "temperature": -1,
+        "pressure": 1025.8,
+        "windSpeed": 5,
+        "windDirection": "SE",
+        "humidity": 80,
         "condition": "Oblačno",
-        "apparentTemperature": -3
+        "apparentTemperature": -6
       },
       {
         "id": "13173",
         "name": "Zrenjanin",
-        "temperature": 1,
-        "pressure": 1025.1,
-        "windSpeed": 4,
+        "temperature": -1,
+        "pressure": 1027.2,
+        "windSpeed": 3,
         "windDirection": "SSE",
-        "humidity": 69,
-        "condition": "Oblačno",
-        "apparentTemperature": -3
+        "humidity": 93,
+        "condition": null,
+        "apparentTemperature": -5
       },
       {
         "id": "13174",
         "name": "Kikinda",
-        "temperature": 0,
-        "pressure": 1025.9,
+        "temperature": 1,
+        "pressure": 1027,
         "windSpeed": 2,
-        "windDirection": "SSW",
-        "humidity": 86,
-        "condition": "Oblačno",
-        "apparentTemperature": -2
+        "windDirection": "SE",
+        "humidity": 100,
+        "condition": null,
+        "apparentTemperature": -1
       },
       {
         "id": "13180",
         "name": "B. Karlovac",
-        "temperature": 0,
-        "pressure": 1024.6,
-        "windSpeed": 8,
+        "temperature": -1,
+        "pressure": 1026.1,
+        "windSpeed": 5,
         "windDirection": "SE",
-        "humidity": 86,
-        "condition": "Oblačno",
+        "humidity": 93,
+        "condition": "Pretežno oblačno",
         "apparentTemperature": -6
       },
       {
         "id": "13262",
         "name": "Loznica",
-        "temperature": 1,
-        "pressure": 1019.3,
-        "windSpeed": 2,
-        "windDirection": "ENE",
-        "humidity": 93,
-        "condition": "Pretežno oblačno",
-        "apparentTemperature": -1
+        "temperature": -2,
+        "pressure": 1020.3,
+        "windSpeed": 3,
+        "windDirection": "E",
+        "humidity": 64,
+        "condition": "Sumaglica",
+        "apparentTemperature": -6
       },
       {
         "id": "13266",
         "name": "S. Mitrovica",
-        "temperature": 2,
-        "pressure": 1025,
-        "windSpeed": 3,
+        "temperature": -1,
+        "pressure": 1025.3,
+        "windSpeed": 4,
         "windDirection": "ESE",
-        "humidity": 75,
-        "condition": "Oblačno",
-        "apparentTemperature": -1
+        "humidity": 93,
+        "condition": "Vedro",
+        "apparentTemperature": -6
       },
       {
         "id": "13269",
         "name": "Valjevo",
-        "temperature": 0,
-        "pressure": 1012.8,
-        "windSpeed": 3,
+        "temperature": -3,
+        "pressure": 1013.7,
+        "windSpeed": 2,
         "windDirection": "E",
         "humidity": 86,
         "condition": "Pretežno oblačno",
-        "apparentTemperature": -4
+        "apparentTemperature": -6
       },
       {
         "id": "13274",
         "name": "Beograd",
-        "temperature": 0,
-        "pressure": 1018.9,
-        "windSpeed": 4,
-        "windDirection": "SE",
+        "temperature": -1,
+        "pressure": 1019.9,
+        "windSpeed": 5,
+        "windDirection": "E",
         "humidity": 69,
-        "condition": "Oblačno",
-        "apparentTemperature": -4
+        "condition": "Pretežno vedro",
+        "apparentTemperature": -6
       },
       {
         "id": "13278",
         "name": "Kragujevac",
-        "temperature": -1,
-        "pressure": 1012.3,
-        "windSpeed": 2,
-        "windDirection": "E",
-        "humidity": 74,
-        "condition": "Oblačno",
+        "temperature": -3,
+        "pressure": 1013.3,
+        "windSpeed": 1,
+        "windDirection": "SE",
+        "humidity": 100,
+        "condition": null,
         "apparentTemperature": -4
       },
       {
         "id": "13279",
         "name": "S. Palanka",
-        "temperature": 0,
-        "pressure": 1020.3,
-        "windSpeed": 7,
+        "temperature": -1,
+        "pressure": 1021.5,
+        "windSpeed": 5,
         "windDirection": "E",
-        "humidity": 100,
-        "condition": "Oblačno",
+        "humidity": 69,
+        "condition": "Pretežno oblačno",
         "apparentTemperature": -6
       },
       {
         "id": "13285",
         "name": "V. Gradište",
         "temperature": -1,
-        "pressure": 1025.4,
+        "pressure": 1027.8,
         "windSpeed": 7,
         "windDirection": "ESE",
         "humidity": 74,
@@ -156,226 +156,182 @@
       {
         "id": "13289",
         "name": "Crni Vrh",
-        "temperature": -9,
-        "pressure": 907.9,
+        "temperature": -10,
+        "pressure": 908.9,
         "windSpeed": null,
         "windDirection": null,
         "humidity": 92,
         "condition": "Magla",
-        "apparentTemperature": -9
+        "apparentTemperature": -10
       },
       {
         "id": "13295",
         "name": "Negotin",
         "temperature": -2,
-        "pressure": 1033.1,
-        "windSpeed": 3,
-        "windDirection": "E",
-        "humidity": 86,
+        "pressure": 1034,
+        "windSpeed": null,
+        "windDirection": null,
+        "humidity": 93,
         "condition": "Oblačno",
-        "apparentTemperature": -6
+        "apparentTemperature": -2
       },
       {
         "id": "13367",
         "name": "Zlatibor",
-        "temperature": -7,
-        "pressure": 908.4,
-        "windSpeed": 3,
-        "windDirection": "NE",
-        "humidity": 100,
-        "condition": "Slab sneg",
-        "apparentTemperature": -12
+        "temperature": -8,
+        "pressure": 908.8,
+        "windSpeed": 1,
+        "windDirection": "ENE",
+        "humidity": 93,
+        "condition": "Magla",
+        "apparentTemperature": -10
       },
       {
         "id": "13369",
         "name": "Sjenica",
-        "temperature": -4,
-        "pressure": 905.8,
-        "windSpeed": 2,
+        "temperature": -7,
+        "pressure": 907,
+        "windSpeed": 1,
         "windDirection": "N",
-        "humidity": 86,
+        "humidity": 93,
         "condition": "Oblačno",
-        "apparentTemperature": -7
+        "apparentTemperature": -9
       },
       {
         "id": "13370",
         "name": "Požega",
-        "temperature": -1,
-        "pressure": 995.3,
-        "windSpeed": 2,
+        "temperature": -3,
+        "pressure": 995.9,
+        "windSpeed": 1,
         "windDirection": "E",
-        "humidity": 80,
-        "condition": "Sumaglica",
+        "humidity": 93,
+        "condition": "Oblačno",
         "apparentTemperature": -4
       },
       {
         "id": "13376",
         "name": "Kraljevo",
-        "temperature": -1,
-        "pressure": 1007.4,
+        "temperature": -3,
+        "pressure": 1008.3,
         "windSpeed": 1,
-        "windDirection": "ENE",
-        "humidity": 80,
+        "windDirection": "E",
+        "humidity": 93,
         "condition": "Oblačno",
-        "apparentTemperature": -2
+        "apparentTemperature": -4
       },
       {
         "id": "13378",
         "name": "Kopaonik",
-        "temperature": -8,
-        "pressure": 830.6,
-        "windSpeed": 6,
+        "temperature": -9,
+        "pressure": 832,
+        "windSpeed": 12,
         "windDirection": "E",
-        "humidity": 93,
+        "humidity": 92,
         "condition": "Magla",
-        "apparentTemperature": -16
+        "apparentTemperature": -20
       },
       {
         "id": "13382",
         "name": "Kuršumlija",
-        "temperature": -2,
-        "pressure": 985.2,
-        "windSpeed": 2,
-        "windDirection": "N",
-        "humidity": 86,
+        "temperature": -4,
+        "pressure": 986.4,
+        "windSpeed": 1,
+        "windDirection": "NE",
+        "humidity": 93,
         "condition": "Oblačno",
         "apparentTemperature": -5
       },
       {
         "id": "13383",
         "name": "Kruševac",
-        "temperature": 0,
-        "pressure": 1013.2,
+        "temperature": -4,
+        "pressure": 1014.7,
         "windSpeed": 1,
-        "windDirection": "N",
-        "humidity": 86,
-        "condition": "Pretežno oblačno",
-        "apparentTemperature": -1
+        "windDirection": "SW",
+        "humidity": 93,
+        "condition": null,
+        "apparentTemperature": -5
       },
       {
         "id": "13384",
         "name": "Ćuprija",
-        "temperature": -1,
-        "pressure": 1020,
-        "windSpeed": 1,
-        "windDirection": "E",
-        "humidity": 86,
+        "temperature": -2,
+        "pressure": 1020.8,
+        "windSpeed": 3,
+        "windDirection": "ENE",
+        "humidity": 93,
         "condition": "Oblačno",
-        "apparentTemperature": -2
+        "apparentTemperature": -6
       },
       {
         "id": "13388",
         "name": "Niš",
-        "temperature": 0,
-        "pressure": 1006.5,
-        "windSpeed": 4,
-        "windDirection": "NNE",
+        "temperature": -2,
+        "pressure": 1008.3,
+        "windSpeed": 2,
+        "windDirection": "NE",
         "humidity": 69,
         "condition": "Pretežno oblačno",
-        "apparentTemperature": -4
+        "apparentTemperature": -5
       },
       {
         "id": "13389",
         "name": "Leskovac",
-        "temperature": 1,
-        "pressure": 1001.7,
-        "windSpeed": 5,
-        "windDirection": "NNE",
+        "temperature": -1,
+        "pressure": 1004.3,
+        "windSpeed": 1,
+        "windDirection": "SSE",
         "humidity": 80,
-        "condition": "Oblačno",
-        "apparentTemperature": -4
+        "condition": null,
+        "apparentTemperature": -2
       },
       {
         "id": "13392",
         "name": "Zaječar",
-        "temperature": -2,
-        "pressure": 1019.4,
-        "windSpeed": 4,
-        "windDirection": "ENE",
-        "humidity": 93,
+        "temperature": -3,
+        "pressure": 1020.3,
+        "windSpeed": 2,
+        "windDirection": "NNE",
+        "humidity": 100,
         "condition": "Sumaglica",
-        "apparentTemperature": -7
+        "apparentTemperature": -6
       },
       {
         "id": "13397",
         "name": "Dimitrovgrad",
-        "temperature": -2,
-        "pressure": 976.5,
+        "temperature": -3,
+        "pressure": 977.7,
         "windSpeed": 5,
-        "windDirection": "SE",
+        "windDirection": "E",
         "humidity": 74,
         "condition": "Oblačno",
-        "apparentTemperature": -7
+        "apparentTemperature": -9
       },
       {
         "id": "13489",
         "name": "Vranje",
-        "temperature": 1,
-        "pressure": 975.3,
-        "windSpeed": 2,
-        "windDirection": "WNW",
-        "humidity": 86,
-        "condition": "Oblačno",
-        "apparentTemperature": -1
+        "temperature": -1,
+        "pressure": 977.2,
+        "windSpeed": 1,
+        "windDirection": "NW",
+        "humidity": 100,
+        "condition": null,
+        "apparentTemperature": -2
       }
     ]
   },
   "forecasts": {
-    "fetchedAt": "2026-11-29T10:31:56.533Z",
-    "lastAttemptAt": "2026-11-29T10:31:56.533Z",
+    "fetchedAt": "2026-11-29T19:21:07.237Z",
+    "lastAttemptAt": "2026-11-29T19:21:07.237Z",
     "status": "ok",
     "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/stanica.php?mp_id=13274",
     "cities": [
       {
         "cityId": "13274",
         "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/stanica.php?mp_id=13274",
-        "issuedAt": "2026-11-28T11:00:00.000Z",
-        "issuedText": "Prognoza ažurirana: 28.11. 12:00.",
+        "issuedAt": "2026-11-29T11:09:00.000Z",
+        "issuedText": "Prognoza ažurirana: 29.11. 12:09.",
         "days": [
-          {
-            "date": "2026-11-29",
-            "high": 2,
-            "low": 0,
-            "condition": 10
-          },
-          {
-            "date": "2026-11-30",
-            "high": 1,
-            "low": -3,
-            "condition": 3
-          },
-          {
-            "date": "2026-12-01",
-            "high": 0,
-            "low": -5,
-            "condition": 3
-          },
-          {
-            "date": "2026-12-02",
-            "high": 1,
-            "low": -6,
-            "condition": 3
-          },
-          {
-            "date": "2026-12-03",
-            "high": 2,
-            "low": -5,
-            "condition": 3
-          }
-        ]
-      },
-      {
-        "cityId": "13168",
-        "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/stanica.php?mp_id=13168",
-        "issuedAt": "2026-11-28T11:00:00.000Z",
-        "issuedText": "Prognoza ažurirana: 28.11. 12:00.",
-        "days": [
-          {
-            "date": "2026-11-29",
-            "high": 2,
-            "low": 0,
-            "condition": 10
-          },
           {
             "date": "2026-11-30",
             "high": 1,
@@ -384,7 +340,7 @@
           },
           {
             "date": "2026-12-01",
-            "high": -1,
+            "high": 1,
             "low": -6,
             "condition": 3
           },
@@ -398,6 +354,50 @@
             "date": "2026-12-03",
             "high": 1,
             "low": -6,
+            "condition": 3
+          },
+          {
+            "date": "2026-12-04",
+            "high": 1,
+            "low": -5,
+            "condition": 4
+          }
+        ]
+      },
+      {
+        "cityId": "13168",
+        "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/stanica.php?mp_id=13168",
+        "issuedAt": "2026-11-29T11:09:00.000Z",
+        "issuedText": "Prognoza ažurirana: 29.11. 12:09.",
+        "days": [
+          {
+            "date": "2026-11-30",
+            "high": 1,
+            "low": -4,
+            "condition": 3
+          },
+          {
+            "date": "2026-12-01",
+            "high": 0,
+            "low": -6,
+            "condition": 3
+          },
+          {
+            "date": "2026-12-02",
+            "high": -2,
+            "low": -7,
+            "condition": 3
+          },
+          {
+            "date": "2026-12-03",
+            "high": 0,
+            "low": -6,
+            "condition": 4
+          },
+          {
+            "date": "2026-12-04",
+            "high": 1,
+            "low": -5,
             "condition": 4
           }
         ]
@@ -405,139 +405,133 @@
       {
         "cityId": "13388",
         "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/stanica.php?mp_id=13388",
-        "issuedAt": "2026-11-28T11:00:00.000Z",
-        "issuedText": "Prognoza ažurirana: 28.11. 12:00.",
+        "issuedAt": "2026-11-29T11:09:00.000Z",
+        "issuedText": "Prognoza ažurirana: 29.11. 12:09.",
         "days": [
           {
-            "date": "2026-11-29",
-            "high": 2,
-            "low": 1,
-            "condition": 14
-          },
-          {
             "date": "2026-11-30",
-            "high": 2,
-            "low": -4,
+            "high": 1,
+            "low": -5,
             "condition": 4
           },
           {
             "date": "2026-12-01",
-            "high": -2,
+            "high": 0,
             "low": -8,
             "condition": 3
           },
           {
             "date": "2026-12-02",
             "high": 0,
-            "low": -9,
+            "low": -10,
             "condition": 3
           },
           {
             "date": "2026-12-03",
             "high": 1,
-            "low": -7,
+            "low": -8,
             "condition": 3
+          },
+          {
+            "date": "2026-12-04",
+            "high": 1,
+            "low": -7,
+            "condition": 4
           }
         ]
       },
       {
         "cityId": "13278",
         "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/stanica.php?mp_id=13278",
-        "issuedAt": "2026-11-28T11:00:00.000Z",
-        "issuedText": "Prognoza ažurirana: 28.11. 12:00.",
+        "issuedAt": "2026-11-29T11:09:00.000Z",
+        "issuedText": "Prognoza ažurirana: 29.11. 12:09.",
         "days": [
-          {
-            "date": "2026-11-29",
-            "high": 1,
-            "low": -1,
-            "condition": 14
-          },
           {
             "date": "2026-11-30",
             "high": 0,
-            "low": -8,
-            "condition": 3
+            "low": -11,
+            "condition": 4
           },
           {
             "date": "2026-12-01",
             "high": -1,
-            "low": -10,
+            "low": -13,
             "condition": 3
           },
           {
             "date": "2026-12-02",
             "high": 0,
-            "low": -10,
+            "low": -13,
             "condition": 3
           },
           {
             "date": "2026-12-03",
-            "high": 1,
-            "low": -8,
+            "high": 0,
+            "low": -11,
             "condition": 3
+          },
+          {
+            "date": "2026-12-04",
+            "high": 2,
+            "low": -9,
+            "condition": 4
           }
         ]
       },
       {
         "cityId": "13367",
         "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/stanica.php?mp_id=13367",
-        "issuedAt": "2026-11-28T11:00:00.000Z",
-        "issuedText": "Prognoza ažurirana: 28.11. 12:00.",
+        "issuedAt": "2026-11-29T11:09:00.000Z",
+        "issuedText": "Prognoza ažurirana: 29.11. 12:09.",
         "days": [
           {
-            "date": "2026-11-29",
-            "high": -4,
-            "low": -5,
-            "condition": 14
-          },
-          {
             "date": "2026-11-30",
-            "high": -7,
-            "low": -9,
+            "high": -8,
+            "low": -10,
             "condition": 7
           },
           {
             "date": "2026-12-01",
-            "high": -8,
+            "high": -5,
             "low": -12,
-            "condition": 10
+            "condition": 4
           },
           {
             "date": "2026-12-02",
-            "high": -3,
-            "low": -11,
+            "high": -2,
+            "low": -12,
             "condition": 3
           },
           {
             "date": "2026-12-03",
-            "high": 0,
-            "low": -8,
+            "high": -1,
+            "low": -9,
             "condition": 3
+          },
+          {
+            "date": "2026-12-04",
+            "high": -1,
+            "low": -7,
+            "condition": 4
           }
         ]
       },
       {
         "cityId": "13481",
         "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/stanica.php?mp_id=13481",
-        "issuedAt": "2026-11-28T11:00:00.000Z",
-        "issuedText": "Prognoza ažurirana: 28.11. 12:00.",
+        "issuedAt": "2026-11-29T11:09:00.000Z",
+        "issuedText": "Prognoza ažurirana: 29.11. 12:09.",
         "days": [
           {
-            "date": "2026-11-29",
-            "high": 1,
-            "low": -1,
-            "condition": 14
-          },
-          {
             "date": "2026-11-30",
-            "high": 2,
-            "low": -3,
+            "high": 0,
+            "low": -5,
             "condition": 10
           },
           {
             "date": "2026-12-01",
-            "high": -3,
-            "low": -8,
+            "high": 0,
+            "low": -9,
             "condition": 4
           },
           {
@@ -551,724 +545,737 @@
             "high": 1,
             "low": -9,
             "condition": 3
+          },
+          {
+            "date": "2026-12-04",
+            "high": 2,
+            "low": -8,
+            "condition": 4
           }
         ]
       }
     ]
   },
   "water": {
-    "fetchedAt": "2026-11-29T10:31:56.533Z",
-    "lastAttemptAt": "2026-11-29T10:31:56.533Z",
+    "fetchedAt": "2026-11-29T19:21:07.237Z",
+    "lastAttemptAt": "2026-11-29T19:21:07.237Z",
     "status": "ok",
     "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/stanje_voda.php",
-    "issuedAt": "2026-11-29T09:50:02.000Z",
+    "issuedAt": "2026-11-29T18:50:02.000Z",
     "stations": [
       {
         "id": "42010",
         "name": "BEZDAN",
         "river": "DUNAV",
-        "stage": -53,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -55,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42015",
         "name": "APATIN",
         "river": "DUNAV",
-        "stage": 8,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 6,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42020",
         "name": "BOGOJEVO",
         "river": "DUNAV",
         "stage": -4,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42030",
         "name": "BAČKA PALANKA",
         "river": "DUNAV",
         "stage": 25,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42035",
         "name": "NOVI SAD",
         "river": "DUNAV",
-        "stage": 63,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 62,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42045",
         "name": "ZEMUN",
         "river": "DUNAV",
-        "stage": 290,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 293,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42050",
         "name": "PANČEVO",
         "river": "DUNAV",
-        "stage": 315,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 317,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42055",
         "name": "SMEDEREVO",
         "river": "DUNAV",
         "stage": 482,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42060",
         "name": "BANATSKA PALANKA",
         "river": "DUNAV",
-        "stage": 698,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 695,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42065",
         "name": "VELIKO GRADIŠTE",
         "river": "DUNAV",
-        "stage": 757,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 752,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42070",
         "name": "GOLUBAC",
         "river": "DUNAV",
-        "stage": 683,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 677,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42095",
         "name": "PRAHOVO",
         "river": "DUNAV",
-        "stage": 197,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 200,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42401",
         "name": "JAŠA TOMIĆ",
         "river": "TAMIŠ",
-        "stage": 124,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 123,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42411",
         "name": "SEČANj",
         "river": "TAMIŠ",
-        "stage": 265,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 263,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42480",
         "name": "MARKOVIĆEVO",
         "river": "BRZAVA",
-        "stage": -81,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -89,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42520",
         "name": "GORNjAK",
         "river": "MLAVA",
-        "stage": 98,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 96,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42527",
         "name": "VELIKO SELO",
         "river": "MLAVA",
-        "stage": 91,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 88,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42535",
         "name": "BRATINAC",
         "river": "MLAVA",
-        "stage": 25,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 28,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42540",
         "name": "KULA",
         "river": "VITOVNICA",
-        "stage": 96,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 90,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42610",
         "name": "KUŠTILj",
         "river": "KARAŠ",
-        "stage": 91,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 87,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42615",
         "name": "DOBRIČEVO",
         "river": "KARAŠ",
         "stage": 327,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42660",
         "name": "KUSIĆ",
         "river": "NERA",
         "stage": 92,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42670",
         "name": "VRAČEV GAJ",
         "river": "NERA",
-        "stage": 110,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "stage": 107,
+        "observedAt": "2026-11-29T17:00:00.000Z"
       },
       {
         "id": "42720",
         "name": "KUČEVO",
         "river": "PEK",
         "stage": 70,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42760",
         "name": "CRNAJKA",
         "river": "CRNAJKA",
-        "stage": 39,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 38,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42901",
         "name": "ČOKONjAR",
         "river": "VELIKI TIMOK",
-        "stage": 124,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 122,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42911",
         "name": "BOGOVINA",
         "river": "CRNI TIMOK",
-        "stage": 61,
-        "observedAt": "2026-11-29T08:30:00.000Z"
+        "stage": 60,
+        "observedAt": "2026-11-29T17:00:00.000Z"
       },
       {
         "id": "42912",
         "name": "ZLOT",
         "river": "ZLOTSKA",
         "stage": 20,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42914",
         "name": "GAMZIGRAD",
         "river": "CRNI TIMOK",
-        "stage": 82,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 81,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42921",
         "name": "KNjAŽEVAC",
         "river": "BELI TIMOK",
-        "stage": 48,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 47,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42925",
         "name": "VRATARNICA",
         "river": "BELI TIMOK",
-        "stage": 34,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 35,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42926",
         "name": "GRLIŠTE",
         "river": "GRLIŠKA",
         "stage": 94,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42929",
         "name": "ZAJEČAR",
         "river": "BELI TIMOK",
         "stage": -63,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42931",
         "name": "RGOŠTE",
         "river": "SVRLjIŠKI TIMOK",
         "stage": 70,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "42935",
         "name": "DONjA KAMENICA",
         "river": "TRGOVIŠKI TIMOK",
-        "stage": 31,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 29,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "44010",
         "name": "NOVI KNEŽEVAC",
         "river": "TISA",
-        "stage": 228,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 222,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "44020",
         "name": "SENTA",
         "river": "TISA",
-        "stage": 276,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 271,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "44028",
         "name": "VRBICA",
         "river": "ZLATICA",
         "stage": 105,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "observedAt": "2026-11-29T17:00:00.000Z"
       },
       {
         "id": "44035",
         "name": "BRANA NOVI BEČEJ GV",
         "river": "TISA",
-        "stage": 400,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 398,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "44040",
         "name": "TITEL",
         "river": "TISA",
         "stage": 194,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "44211",
         "name": "SRPSKI ITEBEJ GV",
         "river": "PLOVNI BEGEJ",
-        "stage": 396,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 397,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "44212",
         "name": "SRPSKI ITEBEJ DV",
         "river": "PLOVNI BEGEJ",
         "stage": 204,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45084",
         "name": "JAMENA",
         "river": "SAVA",
-        "stage": 599,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 606,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45090",
         "name": "SREMSKA MITROVICA",
         "river": "SAVA",
-        "stage": 379,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 381,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45094",
         "name": "ŠABAC",
         "river": "SAVA",
-        "stage": 240,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 241,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45096",
         "name": "BELjIN",
         "river": "SAVA",
-        "stage": 327,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 331,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45098",
         "name": "RAKOVICA",
         "river": "TOPČIDERSKA",
-        "stage": 39,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 36,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45099",
         "name": "BEOGRAD",
         "river": "SAVA",
-        "stage": 250,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 252,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45836",
         "name": "BRODAREVO",
         "river": "LIM",
-        "stage": 207,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 194,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45837",
         "name": "PRIJEPOLjE",
         "river": "LIM",
-        "stage": 158,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 146,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45838",
         "name": "PRIJEPOLjE",
         "river": "MILEŠEVKA",
-        "stage": 21,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 20,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45839",
         "name": "BISTRICA",
         "river": "BISTRICA",
-        "stage": 45,
-        "observedAt": "2026-11-29T09:00:03.000Z"
+        "stage": 44,
+        "observedAt": "2026-11-29T18:00:03.000Z"
       },
       {
         "id": "45842",
         "name": "PRIBOJ",
         "river": "LIM",
-        "stage": 129,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 111,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45843",
         "name": "ČEDOVO",
         "river": "VAPA",
-        "stage": 154,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 153,
+        "observedAt": "2026-11-29T18:00:00.000Z"
+      },
+      {
+        "id": "45865",
+        "name": "BAJINA BAŠTA",
+        "river": "DRINA",
+        "stage": 246,
+        "observedAt": "2026-11-29T12:00:00.000Z"
       },
       {
         "id": "45882",
         "name": "RADALj",
         "river": "DRINA",
         "stage": 231,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45885",
         "name": "BADOVINCI",
         "river": "DRINA",
-        "stage": 52,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 51,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45890",
         "name": "ZAVLAKA",
         "river": "JADAR",
         "stage": 2,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45892",
         "name": "LEŠNICA",
         "river": "JADAR",
-        "stage": 14,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 15,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45902",
         "name": "DEGURIĆ",
         "river": "GRADAC",
-        "stage": -7,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -8,
+        "observedAt": "2026-11-29T17:00:00.000Z"
       },
       {
         "id": "45903",
         "name": "SEDLARI",
         "river": "JABLANICA",
         "stage": 52,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45904",
         "name": "BELO POLjE",
         "river": "OBNICA",
         "stage": 5,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45905",
         "name": "VALjEVO",
         "river": "KOLUBARA",
-        "stage": 12,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 11,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45906",
         "name": "MIONICA",
         "river": "RIBNICA",
-        "stage": 16,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 15,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45908",
         "name": "SLOVAC",
         "river": "KOLUBARA",
-        "stage": 121,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 119,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45909",
         "name": "BOGOVAĐA",
         "river": "LjIG",
-        "stage": 86,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 89,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45910",
         "name": "BELI BROD",
         "river": "KOLUBARA",
-        "stage": 26,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 27,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45912",
         "name": "ZEOKE",
         "river": "PEŠTAN",
-        "stage": 96,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 98,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45914",
         "name": "KOCELjEVA",
         "river": "TAMNAVA",
-        "stage": 39,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 41,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45916",
         "name": "UB",
         "river": "UB",
         "stage": 11,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45917",
         "name": "ĆEMANOV MOST",
         "river": "TAMNAVA",
-        "stage": 60,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 63,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "45920",
         "name": "DRAŽEVAC",
         "river": "KOLUBARA",
-        "stage": 93,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 98,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47010",
         "name": "VARVARIN",
         "river": "VELIKA MORAVA",
-        "stage": -131,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -143,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47025",
         "name": "PARAĆIN",
         "river": "CRNICA",
         "stage": 23,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47029",
         "name": "ĆUPRIJA",
         "river": "RAVANICA",
-        "stage": 65,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 64,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47030",
         "name": "ĆUPRIJA",
         "river": "VELIKA MORAVA",
-        "stage": -46,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -44,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47035",
         "name": "MAJUR",
         "river": "LUGOMIR",
-        "stage": 37,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 36,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47038",
         "name": "JAGODINA",
         "river": "BELICA",
-        "stage": 91,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 86,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47040",
         "name": "BAGRDAN",
         "river": "VELIKA MORAVA",
-        "stage": 40,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 51,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47057",
         "name": "BATOČINA",
         "river": "LEPENICA",
-        "stage": 72,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 68,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47063",
         "name": "MANASTIR MANASIJA",
         "river": "RESAVA",
-        "stage": 38,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 36,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47067",
         "name": "SVILAJNAC",
         "river": "RESAVA",
-        "stage": -23,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -26,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47075",
         "name": "SMEDEREVSKA PALANKA",
         "river": "JASENICA",
-        "stage": 67,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 65,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47076",
         "name": "SMEDEREVSKA PALANKA",
         "river": "KUBRŠNICA",
-        "stage": 95,
-        "observedAt": "2026-11-29T09:15:00.000Z"
+        "stage": 93,
+        "observedAt": "2026-11-29T18:15:00.000Z"
       },
       {
         "id": "47090",
         "name": "LjUBIČEVSKI MOST",
         "river": "VELIKA MORAVA",
-        "stage": -327,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -323,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47101",
         "name": "KRATOVSKA STENA",
         "river": "ZAPADNA MORAVA",
-        "stage": 260,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "stage": 257,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47105",
         "name": "GUČA",
         "river": "BJELICA",
-        "stage": 55,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 54,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47112",
         "name": "PRIJEVOR",
         "river": "KAMENICA",
-        "stage": 45,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 44,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47115",
         "name": "ČAČAK",
         "river": "ZAPADNA MORAVA",
-        "stage": 37,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 35,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47121",
         "name": "BRĐANI",
         "river": "DIČINA",
-        "stage": 71,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 68,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47150",
         "name": "TRSTENIK",
         "river": "ZAPADNA MORAVA",
-        "stage": -37,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -34,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47156",
         "name": "BORAČ",
         "river": "BORAČKA",
-        "stage": 47,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 46,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47168",
         "name": "RAVNI",
         "river": "RASINA",
-        "stage": 51,
-        "observedAt": "2026-11-29T05:00:00.000Z"
+        "stage": 48,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47175",
         "name": "BIVOLjE",
         "river": "RASINA",
-        "stage": 21,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 22,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47195",
         "name": "JASIKA",
         "river": "ZAPADNA MORAVA",
-        "stage": -90,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -89,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47260",
         "name": "RAŠKA",
         "river": "IBAR",
-        "stage": 185,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 193,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47265",
         "name": "NOVI PAZAR",
         "river": "RAŠKA",
-        "stage": 26,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 25,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47269",
         "name": "RAŠKA",
         "river": "RAŠKA",
-        "stage": 86,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 89,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47278",
         "name": "BILjANOVAC",
         "river": "JOŠANICA",
-        "stage": -7,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -6,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47285",
         "name": "MLANČA",
         "river": "STUDENICA",
-        "stage": 23,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 22,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47288",
         "name": "UŠĆE",
         "river": "STUDENICA",
-        "stage": -7,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -9,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47290",
         "name": "UŠĆE",
         "river": "IBAR",
         "stage": 86,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47294",
@@ -1281,357 +1288,321 @@
         "id": "47296",
         "name": "MATARUŠKA BANjA",
         "river": "IBAR",
-        "stage": 14,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 11,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47299",
         "name": "KRALjEVO",
         "river": "IBAR",
-        "stage": 29,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 26,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47350",
         "name": "ARILjE",
         "river": "MORAVICA",
-        "stage": -24,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -26,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47495",
         "name": "POŽEGA",
         "river": "SKRAPEŽ",
-        "stage": 44,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 43,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47528",
         "name": "VRANjSKI PRIBOJ",
         "river": "JUŽNA MORAVA",
         "stage": -176,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47530",
         "name": "VLADIČIN HAN",
         "river": "JUŽNA MORAVA",
         "stage": 22,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47540",
         "name": "GRDELICA",
         "river": "JUŽNA MORAVA",
-        "stage": 28,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 23,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47548",
         "name": "PUKOVAC",
         "river": "PUSTA",
         "stage": 10,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47550",
         "name": "KORVINGRAD",
         "river": "JUŽNA MORAVA",
-        "stage": -153,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -164,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47562",
         "name": "GORNjA TOPONICA",
         "river": "TOPONIČKA",
         "stage": 110,
-        "observedAt": "2026-11-29T08:30:00.000Z"
+        "observedAt": "2026-11-29T17:00:00.000Z"
       },
       {
         "id": "47570",
         "name": "ALEKSINAC",
         "river": "JUŽNA MORAVA",
-        "stage": -77,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -45,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47580",
         "name": "ŽUČKOVAC",
         "river": "MORAVICA",
         "stage": 75,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47589",
         "name": "ALEKSINAC",
         "river": "MORAVICA",
         "stage": 61,
-        "observedAt": "2026-11-29T09:15:00.000Z"
+        "observedAt": "2026-11-29T18:15:00.000Z"
       },
       {
         "id": "47590",
         "name": "MOJSINjE",
         "river": "JUŽNA MORAVA",
-        "stage": 104,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 87,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47620",
         "name": "SVOĐE",
         "river": "LUŽNICA",
-        "stage": -39,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -43,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47630",
         "name": "SVOĐE",
         "river": "VLASINA",
-        "stage": 39,
-        "observedAt": "2026-11-29T08:50:00.000Z"
+        "stage": 38,
+        "observedAt": "2026-11-29T17:50:00.000Z"
       },
       {
         "id": "47640",
         "name": "VLASOTINCE",
         "river": "VLASINA",
-        "stage": 30,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 28,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47665",
         "name": "LESKOVAC",
         "river": "VETERNICA",
-        "stage": 44,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 42,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47740",
         "name": "PEČENjEVCE",
         "river": "JABLANICA",
-        "stage": 29,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "stage": 31,
+        "observedAt": "2026-11-29T17:00:00.000Z"
       },
       {
         "id": "47850",
         "name": "PEPELjEVAC",
         "river": "TOPLICA",
-        "stage": 8,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 6,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47855",
         "name": "VISOKA",
         "river": "KOSANICA",
-        "stage": -34,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "stage": -35,
+        "observedAt": "2026-11-29T17:00:00.000Z"
       },
       {
         "id": "47880",
         "name": "PROKUPLjE",
         "river": "TOPLICA",
-        "stage": -18,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -17,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47890",
         "name": "DOLjEVAC",
         "river": "TOPLICA",
         "stage": -6,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47910",
         "name": "DIMITROVGRAD",
         "river": "NIŠAVA",
-        "stage": 62,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "stage": 63,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47911",
         "name": "MRTVINE",
         "river": "GABERSKA",
-        "stage": 66,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 68,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47912",
         "name": "STRAZIMIROVCI",
         "river": "JERMA",
-        "stage": 39,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "stage": 38,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47914",
         "name": "TRNSKI ODOROVCI",
         "river": "JERMA",
-        "stage": 71,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 70,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47920",
         "name": "PIROT",
         "river": "NIŠAVA",
-        "stage": -47,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "stage": -57,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47939",
         "name": "IZATOVAC",
         "river": "VISOČICA",
-        "stage": 71,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 69,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47945",
         "name": "STANIČENjE",
         "river": "TEMSKA",
-        "stage": 43,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 42,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47946",
         "name": "VISOČKA RŽANA",
         "river": "DOJKINAČKA",
-        "stage": 59,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 58,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47950",
         "name": "BELA PALANKA",
         "river": "NIŠAVA",
-        "stage": 84,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 58,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47975",
         "name": "RADIKINA BARA",
         "river": "KUTINSKA",
-        "stage": 17,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 16,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "47990",
         "name": "NIŠ",
         "river": "NIŠAVA",
-        "stage": 127,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 108,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "63410",
         "name": "BARBACE",
         "river": "PČINjA",
-        "stage": -17,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": -15,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "64109",
         "name": "RIBARCE",
         "river": "DRAGOVIŠTICA",
-        "stage": 37,
-        "observedAt": "2026-11-29T01:00:00.000Z"
+        "stage": 38,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "64111",
         "name": "RIBARCE",
         "river": "BRANKOVAČKA",
-        "stage": 39,
-        "observedAt": "2026-11-29T08:30:00.000Z"
+        "stage": 38,
+        "observedAt": "2026-11-29T17:00:00.000Z"
       },
       {
         "id": "64129",
         "name": "BOSILjGRAD",
         "river": "LjUBATSKA",
         "stage": 33,
-        "observedAt": "2026-11-29T08:00:00.000Z"
+        "observedAt": "2026-11-29T14:00:00.000Z"
       },
       {
         "id": "99073",
         "name": "GORNjA GOREVNICA",
         "river": "ČEMERNICA",
-        "stage": 60,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 59,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "99079",
         "name": "GRADINA",
         "river": "MORAVICA",
-        "stage": 105,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 103,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "99108",
         "name": "RADOBUĐA",
         "river": "VELIKI RZAV",
-        "stage": 95,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 93,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "99241",
         "name": "KRUŠČICA",
         "river": "MALI RZAV",
         "stage": 32,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "99266",
         "name": "KRUŠČICA",
         "river": "VELIKI RZAV",
-        "stage": 90,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "stage": 88,
+        "observedAt": "2026-11-29T18:00:00.000Z"
       },
       {
         "id": "99302",
         "name": "MOROVIĆ",
         "river": "STUDVA",
         "stage": 220,
-        "observedAt": "2026-11-29T09:00:00.000Z"
+        "observedAt": "2026-11-29T18:00:00.000Z"
       }
     ]
   },
   "history": {
-    "fetchedAt": "2026-11-29T10:31:56.533Z",
-    "lastAttemptAt": "2026-11-29T10:31:56.533Z",
+    "fetchedAt": "2026-11-29T19:21:07.237Z",
+    "lastAttemptAt": "2026-11-29T19:21:07.237Z",
     "status": "ok",
     "sourceUrl": "https://www.hidmet.gov.rs/data/hid_nrt_feed_rss_atom/42045_lat.xml",
     "stationId": "42045",
     "name": "Zemun",
     "river": "Dunav",
     "points": [
-      {
-        "time": "2026-11-22T10:00:00.000Z",
-        "stage": 262
-      },
-      {
-        "time": "2026-11-22T11:00:00.000Z",
-        "stage": 262
-      },
-      {
-        "time": "2026-11-22T12:00:00.000Z",
-        "stage": 264
-      },
-      {
-        "time": "2026-11-22T13:00:00.000Z",
-        "stage": 265
-      },
-      {
-        "time": "2026-11-22T14:00:00.000Z",
-        "stage": 266
-      },
-      {
-        "time": "2026-11-22T15:00:00.000Z",
-        "stage": 266
-      },
-      {
-        "time": "2026-11-22T16:00:00.000Z",
-        "stage": 266
-      },
-      {
-        "time": "2026-11-22T17:00:00.000Z",
-        "stage": 267
-      },
-      {
-        "time": "2026-11-22T18:00:00.000Z",
-        "stage": 267
-      },
       {
         "time": "2026-11-22T19:00:00.000Z",
         "stage": 267
@@ -2267,6 +2238,42 @@
       {
         "time": "2026-11-29T09:00:00.000Z",
         "stage": 290
+      },
+      {
+        "time": "2026-11-29T10:00:00.000Z",
+        "stage": 291
+      },
+      {
+        "time": "2026-11-29T11:00:00.000Z",
+        "stage": 291
+      },
+      {
+        "time": "2026-11-29T12:00:00.000Z",
+        "stage": 291
+      },
+      {
+        "time": "2026-11-29T13:00:00.000Z",
+        "stage": 292
+      },
+      {
+        "time": "2026-11-29T14:00:00.000Z",
+        "stage": 294
+      },
+      {
+        "time": "2026-11-29T15:00:00.000Z",
+        "stage": 292
+      },
+      {
+        "time": "2026-11-29T16:00:00.000Z",
+        "stage": 293
+      },
+      {
+        "time": "2026-11-29T17:00:00.000Z",
+        "stage": 293
+      },
+      {
+        "time": "2026-11-29T18:00:00.000Z",
+        "stage": 293
       }
     ]
   }
