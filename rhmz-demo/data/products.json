@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:15:16.664Z",
+  "generatedAt": "2026-12-05T01:55:02.332Z",
   "products": [
     {
       "id": "automatske-stanice",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/automatske.php",
       "fetchedAt": "2026-12-01T02:21:53.377Z",
-      "lastAttemptAt": "2026-12-04T19:15:09.522Z",
+      "lastAttemptAt": "2026-12-05T01:54:53.744Z",
       "status": "error",
       "issuedAt": null,
       "observedAt": "2026-12-01T02:10:00.000Z",
@@ -697,8 +697,8 @@
     {
       "id": "padavine",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/padavine.php",
-      "fetchedAt": "2026-12-04T19:15:12.503Z",
-      "lastAttemptAt": "2026-12-04T19:15:12.503Z",
+      "fetchedAt": "2026-12-05T01:54:57.360Z",
+      "lastAttemptAt": "2026-12-05T01:54:57.360Z",
       "status": "ok",
       "issuedAt": "2026-12-04T10:13:01.000Z",
       "observedAt": "2026-12-04T06:00:00.000Z",
@@ -1663,12 +1663,13 @@
     {
       "id": "sneg",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/sneg.php",
-      "fetchedAt": "2026-12-04T19:15:13.260Z",
-      "lastAttemptAt": "2026-12-04T19:15:13.260Z",
+      "fetchedAt": "2026-12-05T01:54:58.067Z",
+      "lastAttemptAt": "2026-12-05T01:54:58.067Z",
       "status": "ok",
       "issuedAt": null,
-      "observedAt": "2026-12-04T18:00:00.000Z",
+      "observedAt": "2026-12-05T00:00:00.000Z",
       "validDates": [
+        "2026-12-05",
         "2026-12-04"
       ],
       "noteSr": "Svaka kolona ima svoj datum i termin u UTC. Prazno polje znači da podatak nije objavljen; ne znači da snega nema. Datum starog izveštaja se ne menja pri preuzimanju.",
@@ -1686,8 +1687,8 @@
               "kind": "text"
             },
             {
-              "sr": "00:00 UTC · 04.12.2026",
-              "en": "00:00 UTC · 04.12.2026",
+              "sr": "00:00 UTC · 05.12.2026",
+              "en": "00:00 UTC · 05.12.2026",
               "unit": "cm",
               "kind": "number"
             },
@@ -1786,7 +1787,7 @@
             {
               "cells": [
                 "Valjevo",
-                null,
+                9,
                 9,
                 9,
                 9
@@ -1867,7 +1868,7 @@
             {
               "cells": [
                 "Požega",
-                7,
+                6,
                 7,
                 6,
                 6
@@ -1885,7 +1886,7 @@
             {
               "cells": [
                 "Kopaonik",
-                10,
+                6,
                 9,
                 9,
                 6
@@ -1972,11 +1973,11 @@
     {
       "id": "evropa",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/evropa.php",
-      "fetchedAt": "2026-12-04T19:15:13.407Z",
-      "lastAttemptAt": "2026-12-04T19:15:13.407Z",
+      "fetchedAt": "2026-12-05T01:54:58.268Z",
+      "lastAttemptAt": "2026-12-05T01:54:58.268Z",
       "status": "ok",
       "issuedAt": null,
-      "observedAt": "2026-12-04T19:00:00.000Z",
+      "observedAt": "2026-12-05T01:00:00.000Z",
       "validDates": [],
       "noteSr": "",
       "noteEn": "",
@@ -2025,20 +2026,20 @@
             {
               "cells": [
                 "Amsterdam",
-                7,
-                1038,
+                6,
+                1037,
                 "NE",
-                2,
+                1,
                 null
               ]
             },
             {
               "cells": [
                 "Atina",
-                10,
-                1028,
-                "NE",
-                4,
+                9,
+                1026,
+                null,
+                null,
                 null
               ]
             },
@@ -2046,37 +2047,27 @@
               "cells": [
                 "Banja Luka",
                 -2,
-                1039,
-                "N",
+                1038,
+                "NW",
                 1,
                 "Oblačno"
               ]
             },
             {
               "cells": [
-                "Bar",
-                8,
-                1027,
-                "SE",
-                1,
+                "Barselona",
+                11,
+                1033,
+                "N",
+                5,
                 "Vedro"
               ]
             },
             {
               "cells": [
-                "Barselona",
-                14,
-                1033,
-                "NW",
-                3,
-                null
-              ]
-            },
-            {
-              "cells": [
                 "Beč",
-                0,
-                1039,
+                -1,
+                1038,
                 "NW",
                 2,
                 null
@@ -2087,7 +2078,7 @@
                 "Berlin",
                 0,
                 1041,
-                "NW",
+                "N",
                 1,
                 null
               ]
@@ -2095,9 +2086,9 @@
             {
               "cells": [
                 "Bolonja",
-                2,
-                1033,
-                "SW",
+                1,
+                1032,
+                "S",
                 3,
                 null
               ]
@@ -2105,8 +2096,8 @@
             {
               "cells": [
                 "Bon",
-                8,
-                1038,
+                6,
+                1037,
                 "E",
                 2,
                 null
@@ -2115,28 +2106,28 @@
             {
               "cells": [
                 "Bratislava",
-                -1,
-                1039,
-                "S",
-                2,
-                "Oblačno"
+                -3,
+                1038,
+                "NE",
+                1,
+                "Magla"
               ]
             },
             {
               "cells": [
                 "Brisel",
                 7,
-                1037,
-                "00",
-                0,
+                1036,
+                "NE",
+                2,
                 "Oblačno"
               ]
             },
             {
               "cells": [
                 "Budimpešta",
-                -1,
-                1039,
+                -2,
+                1038,
                 "W",
                 2,
                 null
@@ -2145,19 +2136,19 @@
             {
               "cells": [
                 "Bukurešt",
-                -3,
-                1033,
+                -4,
+                1032,
                 "SW",
-                3,
-                "Pretežno vedro"
+                1,
+                null
               ]
             },
             {
               "cells": [
                 "Cirih",
                 0,
-                1038,
-                "N",
+                1037,
+                "NE",
                 3,
                 null
               ]
@@ -2166,9 +2157,9 @@
               "cells": [
                 "Dubrovnik",
                 11,
-                1028,
+                1027,
                 "NE",
-                2,
+                7,
                 "Vedro"
               ]
             },
@@ -2176,58 +2167,48 @@
               "cells": [
                 "Frankfurt",
                 5,
-                1039,
-                "E",
-                2,
-                "Oblačno"
-              ]
-            },
-            {
-              "cells": [
-                "Helsinki",
-                4,
-                1030,
-                "NW",
-                4,
-                "Rosulja (sipeća kiša)"
-              ]
-            },
-            {
-              "cells": [
-                "Herceg Novi",
-                8,
-                1027,
-                "W",
-                1,
-                "Vedro"
-              ]
-            },
-            {
-              "cells": [
-                "Insbruk",
-                -5,
-                1040,
-                "00",
+                1037,
+                "SE",
                 1,
                 null
               ]
             },
             {
               "cells": [
+                "Helsinki",
+                2,
+                1031,
+                "W",
+                3,
+                "Oblačno"
+              ]
+            },
+            {
+              "cells": [
+                "Insbruk",
+                -7,
+                1041,
+                "00",
+                2,
+                null
+              ]
+            },
+            {
+              "cells": [
                 "Kairo",
-                16,
-                1021,
-                "NW",
+                14,
+                1019,
+                "SW",
                 4,
-                "Pretežno vedro"
+                null
               ]
             },
             {
               "cells": [
                 "Kijev",
-                2,
+                1,
                 1027,
-                "NW",
+                "N",
                 3,
                 "Oblačno"
               ]
@@ -2235,9 +2216,9 @@
             {
               "cells": [
                 "Kopenhagen",
-                5,
-                1040,
-                "W",
+                3,
+                1039,
+                "SW",
                 2,
                 "Oblačno"
               ]
@@ -2246,7 +2227,7 @@
               "cells": [
                 "Krit",
                 13,
-                1025,
+                1023,
                 "NW",
                 9,
                 "Delimično oblačno"
@@ -2255,18 +2236,18 @@
             {
               "cells": [
                 "Larnaka",
-                12,
-                1017,
-                "E",
-                1,
-                "Slaba kiša"
+                10,
+                1016,
+                "NW",
+                5,
+                "Vedro"
               ]
             },
             {
               "cells": [
                 "Madrid",
-                8,
-                1033,
+                3,
+                1035,
                 "N",
                 2,
                 null
@@ -2275,8 +2256,8 @@
             {
               "cells": [
                 "Malta",
-                13,
-                1030,
+                11,
+                1029,
                 "W",
                 3,
                 "Vedro"
@@ -2285,29 +2266,29 @@
             {
               "cells": [
                 "Milano",
-                2,
-                1033,
-                "W",
+                -1,
+                1032,
+                "00",
                 0,
-                "Vedro"
+                "Magla"
               ]
             },
             {
               "cells": [
                 "Minhen",
-                0,
+                -2,
                 1039,
-                "NE",
-                2,
+                "E",
+                3,
                 null
               ]
             },
             {
               "cells": [
                 "Minsk",
-                2,
-                1030,
-                "N",
+                0,
+                1032,
+                "NE",
                 2,
                 "Pretežno oblačno"
               ]
@@ -2315,30 +2296,30 @@
             {
               "cells": [
                 "Moskva",
-                -6,
-                1026,
-                "E",
-                1,
-                "Umeren sneg"
+                -5,
+                1031,
+                "00",
+                0,
+                "Oblačno"
               ]
             },
             {
               "cells": [
                 "Nica",
-                10,
-                1032,
+                8,
+                1031,
                 null,
                 null,
-                "Pretežno vedro"
+                "Vedro"
               ]
             },
             {
               "cells": [
                 "Nikšić",
-                8,
-                1029,
-                "N",
                 5,
+                1028,
+                "N",
+                6,
                 "Vedro"
               ]
             },
@@ -2347,7 +2328,7 @@
                 "Oslo",
                 -3,
                 null,
-                "W",
+                "S",
                 1,
                 null
               ]
@@ -2355,18 +2336,18 @@
             {
               "cells": [
                 "Palermo",
-                14,
-                1031,
-                "E",
-                3,
+                15,
+                1030,
+                "N",
+                4,
                 null
               ]
             },
             {
               "cells": [
                 "Pariz",
-                7,
-                1036,
+                6,
+                1035,
                 null,
                 null,
                 "Oblačno"
@@ -2374,20 +2355,10 @@
             },
             {
               "cells": [
-                "Pljevlja",
-                -2,
-                null,
-                null,
-                null,
-                "Delimično oblačno"
-              ]
-            },
-            {
-              "cells": [
                 "Podgorica",
-                5,
-                1029,
-                "NW",
+                1,
+                1028,
+                "SE",
                 1,
                 "Vedro"
               ]
@@ -2395,17 +2366,17 @@
             {
               "cells": [
                 "Prag",
-                -2,
+                -3,
                 1041,
                 "W",
                 1,
-                "Slab sneg"
+                "Oblačno"
               ]
             },
             {
               "cells": [
                 "Rijeka",
-                9,
+                7,
                 1032,
                 "NE",
                 4,
@@ -2415,19 +2386,19 @@
             {
               "cells": [
                 "Rim",
-                5,
-                1031,
+                2,
+                1030,
                 "NE",
-                1,
+                2,
                 "Vedro"
               ]
             },
             {
               "cells": [
                 "Rodos",
-                16,
-                1019,
-                "N",
+                9,
+                1018,
+                "SE",
                 3,
                 "Vedro"
               ]
@@ -2435,10 +2406,10 @@
             {
               "cells": [
                 "Sankt Peterburg",
-                -1,
-                1031,
-                "NW",
-                1,
+                0,
+                1032,
+                "W",
+                2,
                 "Oblačno"
               ]
             },
@@ -2446,57 +2417,87 @@
               "cells": [
                 "Segedin",
                 -1,
-                1039,
-                "E",
-                1,
+                1038,
+                "W",
+                2,
                 null
               ]
             },
             {
               "cells": [
                 "Skoplje",
-                -1,
+                -2,
                 1035,
                 "N",
-                3,
+                2,
                 "Vedro"
               ]
             },
             {
               "cells": [
                 "Sofija",
-                -5,
+                -7,
                 1036,
                 "W",
                 2,
-                "Vedro"
+                "Pretežno oblačno"
               ]
             },
             {
               "cells": [
                 "Solun",
-                4,
-                1031,
-                null,
-                null,
+                0,
+                1030,
+                "E",
+                2,
                 "Vedro"
               ]
             },
             {
               "cells": [
-                "Ženeva",
+                "Split",
+                10,
+                1028,
+                "N",
+                2,
+                "Vedro"
+              ]
+            },
+            {
+              "cells": [
+                "Stokholm",
+                1,
+                1035,
+                "W",
                 5,
+                null
+              ]
+            },
+            {
+              "cells": [
+                "Temišvar",
+                -3,
+                1038,
+                "NE",
+                1,
+                "Oblačno"
+              ]
+            },
+            {
+              "cells": [
+                "Ženeva",
+                3,
                 1036,
                 "NE",
-                2,
+                3,
                 null
               ]
             },
             {
               "cells": [
                 "Đenova",
-                11,
-                1032,
+                10,
+                1030,
                 "NE",
                 5,
                 "Vedro"
@@ -2511,13 +2512,12 @@
     {
       "id": "srbija",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/index.php",
-      "fetchedAt": "2026-12-04T19:15:14.140Z",
-      "lastAttemptAt": "2026-12-04T19:15:14.140Z",
+      "fetchedAt": "2026-12-05T01:54:58.995Z",
+      "lastAttemptAt": "2026-12-05T01:54:58.995Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
       "validDates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-06"
       ],
@@ -2534,23 +2534,6 @@
               "sr": "Grad",
               "en": "City",
               "kind": "text"
-            },
-            {
-              "sr": "2026-12-04 · maks.",
-              "en": "2026-12-04 · max",
-              "unit": "°C",
-              "kind": "number"
-            },
-            {
-              "sr": "2026-12-04 · pojava",
-              "en": "2026-12-04 · weather",
-              "kind": "condition"
-            },
-            {
-              "sr": "2026-12-05 · min.",
-              "en": "2026-12-05 · min",
-              "unit": "°C",
-              "kind": "number"
             },
             {
               "sr": "2026-12-05 · maks.",
@@ -2585,9 +2568,6 @@
             {
               "cells": [
                 "Palić",
-                -2,
-                10,
-                -5,
                 1,
                 7,
                 -2,
@@ -2598,9 +2578,6 @@
             {
               "cells": [
                 "Novi Sad",
-                -3,
-                7,
-                -4,
                 1,
                 7,
                 -2,
@@ -2611,9 +2588,6 @@
             {
               "cells": [
                 "Loznica",
-                -1,
-                7,
-                -4,
                 2,
                 7,
                 0,
@@ -2624,9 +2598,6 @@
             {
               "cells": [
                 "Beograd",
-                -3,
-                7,
-                -4,
                 0,
                 7,
                 -1,
@@ -2637,9 +2608,6 @@
             {
               "cells": [
                 "Kragujevac",
-                -3,
-                7,
-                -4,
                 1,
                 7,
                 -1,
@@ -2650,9 +2618,6 @@
             {
               "cells": [
                 "Negotin",
-                2,
-                3,
-                -2,
                 4,
                 3,
                 -2,
@@ -2663,9 +2628,6 @@
             {
               "cells": [
                 "Zlatibor",
-                -1,
-                4,
-                -8,
                 -4,
                 10,
                 -6,
@@ -2676,9 +2638,6 @@
             {
               "cells": [
                 "Kraljevo",
-                -3,
-                7,
-                -5,
                 1,
                 14,
                 -1,
@@ -2689,9 +2648,6 @@
             {
               "cells": [
                 "Kopaonik",
-                5,
-                3,
-                -7,
                 -3,
                 10,
                 -10,
@@ -2702,9 +2658,6 @@
             {
               "cells": [
                 "Niš",
-                -2,
-                14,
-                -5,
                 0,
                 7,
                 -1,
@@ -2715,9 +2668,6 @@
             {
               "cells": [
                 "Priština",
-                -1,
-                4,
-                -6,
                 -1,
                 10,
                 -3,
@@ -2735,7 +2685,7 @@
       "id": "uv-indeks",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/uv1.php",
       "fetchedAt": "2026-12-03T19:33:45.828Z",
-      "lastAttemptAt": "2026-12-04T19:15:09.522Z",
+      "lastAttemptAt": "2026-12-05T01:54:53.744Z",
       "status": "error",
       "issuedAt": null,
       "observedAt": null,
@@ -3011,33 +2961,20 @@
     {
       "id": "bioprognoza",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/bioprognoza.php",
-      "fetchedAt": "2026-12-04T19:15:14.530Z",
-      "lastAttemptAt": "2026-12-04T19:15:14.530Z",
+      "fetchedAt": "2026-12-05T01:54:59.460Z",
+      "lastAttemptAt": "2026-12-05T01:54:59.460Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
       "validDates": [
-        "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-06"
       ],
       "noteSr": "Izvorni tekst RHMZ-a na srpskom jeziku. Datum važenja je naveden uz svaki izveštaj; vreme izdavanja nije zasebno potvrđeno.",
       "noteEn": "Each forecast has a validity date; an independent issue time has not been verified. Where available, the English view displays a reviewed summary or the separately published official English edition.",
       "attribution": "RHMZ Srbije",
       "tables": [],
       "text": [
-        {
-          "heading": "Biometeorološka prognoza za Srbiju za: 04.12.2026. - PETAK",
-          "body": "Očekivana biometeorološka situacija može nepovolјno delovati na srčane bolesnike, astmatičare i nervno labilne osobe. Kod meteoropata mogući su bolovi u kostima i zglobovima i promenlјivo raspoloženje. U saobraćaju se savetuje dodatna pažnja.",
-          "date": "2026-12-04",
-          "english": {
-            "heading": "Biometeorological forecast: 04.12.2026. - FRIDAY",
-            "body": "The expected biometeorological situation may unfavorably influence heart patients, asthmatics and mentally unstable persons. Meteoropaths may be affected by changeable mood, joint and bone pains. It is advised to pay extra attention in traffic.",
-            "kind": "official-edition",
-            "sourceUrl": "https://www.hidmet.gov.rs/eng/prognoza/bioprognoza.php",
-            "checkedAt": "2026-12-04T19:15:14.664Z",
-            "sourceHash": null
-          }
-        },
         {
           "heading": "Biometeorološka prognoza za Srbiju za: 05.12.2026. - SUBOTA",
           "body": "Relativno povolјna biometeorološka situacija za većinu hronično obolelih. Oprez se savetuje srčanim i cerebrovaskularnim bolesnicima. Izvestan oprez se u jutarnjim časovima savetuje astmatičarima. Kod meteoropata su mogući reumatski bolovi i neraspoloženje.",
@@ -3047,7 +2984,20 @@
             "body": "Relatively favourable biometeorological situation for the majority of chronically sick. Caution is advised to cardiac and cerebrovascular patients. Certain caution in the morning hours is advised to asthmatics. Meteorophats may experience rheumatic pains and bad mood.",
             "kind": "official-edition",
             "sourceUrl": "https://www.hidmet.gov.rs/eng/prognoza/bioprognoza.php",
-            "checkedAt": "2026-12-04T19:15:14.664Z",
+            "checkedAt": "2026-12-05T01:54:59.648Z",
+            "sourceHash": null
+          }
+        },
+        {
+          "heading": "Biometeorološka prognoza za Srbiju za: 06.12.2026. - NEDELJA",
+          "body": "Većina hronično obolelih i osetlјivih osoba može osetiti uobičajene tegobe usled očekivane biometeorološke situacije. Kardiovaskularnim bolesnicima i astmatičarima se savetuje izvesna opreznost. Meteoropatske reakcije su moguće u vidu neraspoloženja, pospanosti i glavobolјe.",
+          "date": "2026-12-06",
+          "english": {
+            "heading": "Biometeorological forecast: 06.12.2026. - SUNDAY",
+            "body": "The majority of chronically sick and sensitive persons may experience usual health problems due to the expected biometeorological situation. Cardiovascular patients and asthmatics are advised to take certain caution. Meteoropathic reactions may take the form of bad mood, sleepiness and headache.",
+            "kind": "official-edition",
+            "sourceUrl": "https://www.hidmet.gov.rs/eng/prognoza/bioprognoza.php",
+            "checkedAt": "2026-12-05T01:54:59.648Z",
             "sourceHash": null
           }
         }
@@ -3057,8 +3007,8 @@
     {
       "id": "dnevni-vodostaji",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/stanje_voda.php",
-      "fetchedAt": "2026-12-04T19:15:14.890Z",
-      "lastAttemptAt": "2026-12-04T19:15:14.890Z",
+      "fetchedAt": "2026-12-05T01:54:59.982Z",
+      "lastAttemptAt": "2026-12-05T01:54:59.982Z",
       "status": "ok",
       "issuedAt": "2026-12-04T08:22:16.000Z",
       "observedAt": "2026-12-04T06:00:00.000Z",
@@ -3904,8 +3854,8 @@
     {
       "id": "prognoza-voda",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/prognoza_voda.php",
-      "fetchedAt": "2026-12-04T19:15:15.646Z",
-      "lastAttemptAt": "2026-12-04T19:15:15.646Z",
+      "fetchedAt": "2026-12-05T01:55:00.974Z",
+      "lastAttemptAt": "2026-12-05T01:55:00.974Z",
       "status": "ok",
       "issuedAt": "2026-12-04T09:10:54.000Z",
       "observedAt": null,
@@ -4282,8 +4232,8 @@
     {
       "id": "mali-tokovi",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/prognoza/hbv/index.php",
-      "fetchedAt": "2026-12-04T19:15:15.993Z",
-      "lastAttemptAt": "2026-12-04T19:15:15.993Z",
+      "fetchedAt": "2026-12-05T01:55:01.357Z",
+      "lastAttemptAt": "2026-12-05T01:55:01.357Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
@@ -4512,11 +4462,11 @@
     {
       "id": "radar",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/radarska3.php",
-      "fetchedAt": "2026-12-04T19:15:16.135Z",
-      "lastAttemptAt": "2026-12-04T19:15:16.135Z",
+      "fetchedAt": "2026-12-05T01:55:01.556Z",
+      "lastAttemptAt": "2026-12-05T01:55:01.556Z",
       "status": "ok",
       "issuedAt": null,
-      "observedAt": "2026-12-04T19:00:00.000Z",
+      "observedAt": "2026-12-05T01:45:00.000Z",
       "validDates": [],
       "noteSr": "Originalni radarski kompozit. dBZ označava radarsku reflektivnost, a ne količinu padavina u milimetrima. Termine čitamo iz izvornih naziva datoteka u UTC. Slike se učitavaju direktno sa RHMZ-a.",
       "noteEn": "Original radar composite. dBZ represents radar reflectivity, not millimetres of rainfall. Frame times come from source UTC filenames. Images load directly from RHMZ.",
@@ -4525,44 +4475,44 @@
       "text": [],
       "images": [
         {
-          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120417150000dBZ.cappi.png",
-          "time": "2026-12-04T17:15:00.000Z"
+          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120500000000dBZ.cappi.png",
+          "time": "2026-12-05T00:00:00.000Z"
         },
         {
-          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120417300000dBZ.cappi.png",
-          "time": "2026-12-04T17:30:00.000Z"
+          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120500150000dBZ.cappi.png",
+          "time": "2026-12-05T00:15:00.000Z"
         },
         {
-          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120417450000dBZ.cappi.png",
-          "time": "2026-12-04T17:45:00.000Z"
+          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120500300000dBZ.cappi.png",
+          "time": "2026-12-05T00:30:00.000Z"
         },
         {
-          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120418000000dBZ.cappi.png",
-          "time": "2026-12-04T18:00:00.000Z"
+          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120500450000dBZ.cappi.png",
+          "time": "2026-12-05T00:45:00.000Z"
         },
         {
-          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120418150000dBZ.cappi.png",
-          "time": "2026-12-04T18:15:00.000Z"
+          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120501000000dBZ.cappi.png",
+          "time": "2026-12-05T01:00:00.000Z"
         },
         {
-          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120418300000dBZ.cappi.png",
-          "time": "2026-12-04T18:30:00.000Z"
+          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120501150000dBZ.cappi.png",
+          "time": "2026-12-05T01:15:00.000Z"
         },
         {
-          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120418450000dBZ.cappi.png",
-          "time": "2026-12-04T18:45:00.000Z"
+          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120501300000dBZ.cappi.png",
+          "time": "2026-12-05T01:30:00.000Z"
         },
         {
-          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120419000000dBZ.cappi.png",
-          "time": "2026-12-04T19:00:00.000Z"
+          "url": "https://www.hidmet.gov.rs/data/radarska_slika/kompozit/ko2026120501450000dBZ.cappi.png",
+          "time": "2026-12-05T01:45:00.000Z"
         }
       ]
     },
     {
       "id": "satelit",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/osmotreni/satelit_anim.php?type=Ser_com",
-      "fetchedAt": "2026-12-04T19:15:16.262Z",
-      "lastAttemptAt": "2026-12-04T19:15:16.262Z",
+      "fetchedAt": "2026-12-05T01:55:01.761Z",
+      "lastAttemptAt": "2026-12-05T01:55:01.761Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
@@ -4602,19 +4552,19 @@
     {
       "id": "upozorenja",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/upozorenja/index.php",
-      "fetchedAt": "2026-12-04T19:15:16.397Z",
-      "lastAttemptAt": "2026-12-04T19:15:16.397Z",
+      "fetchedAt": "2026-12-05T01:55:01.957Z",
+      "lastAttemptAt": "2026-12-05T01:55:01.957Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
       "validFrom": "2026-12-04T10:54:00.000Z",
-      "validUntil": "2026-12-05T02:44:00.000Z",
+      "validUntil": "2026-12-05T10:55:00.000Z",
       "validPeriods": [
         {
           "sr": "Meteorološko upozorenje",
           "en": "Weather warning",
           "from": "2026-12-04T10:54:00.000Z",
-          "until": "2026-12-05T02:44:00.000Z"
+          "until": "2026-12-05T10:55:00.000Z"
         },
         {
           "sr": "Hidrološko upozorenje",
@@ -4631,7 +4581,7 @@
       "text": [
         {
           "heading": "Meteorološka i hidrološka upozorenja",
-          "body": "UPOZORENJA RHMZ Meteorološko upozorenje PETAK, 04.12.2026. u 15:40 h UPOZORENJE ZA PODRUČJE SRBIJE NA LOKALNU POJAVU PADAVINA KOJE ĆE SE LEDITI NA TLU Do kraja dana i tokom noći, kao i sutra ujutru, niska oblačnost će uslovlјavati povremeno slabe padavine koje će se lediti na tlu. Za više detalјa pogledajte: Meteoalarm Upozorenje je za period od: 11:54 04.12.2026. do: 03:44 05.12.2026. Hidrološko upozorenje Na Dunavu od Bezdana do Novog Sada narednih dana vodostaji će se kretati ispod niskih plovidbenih nivoa. Za više detalja pogledajte: Prognoza voda Upozorenje je za period od: 08:24 04.12.2026. do: 08:24 08.12.2026. RHMZ Srbije 04.12.2026 Trenutno nema aktuelnog agrometeorološkog upozorenja. RHMZ Srbije 04.12.2026 Trenutno nema vanredne agrometeorološke informacije.",
+          "body": "UPOZORENJA RHMZ Meteorološko upozorenje PETAK, 04.12.2026. u 21:00 h UPOZORENJE ZA PODRUČJE SRBIJE NA LOKALNU POJAVU PADAVINA KOJE ĆE SE LEDITI NA TLU Do kraja dana i tokom noći, kao i sutra ujutru, niska oblačnost će uslovlјavati povremeno slabe padavine koje će se lediti na tlu. UPOZORENJE ZA PODRUČJE BEOGRADA NA POJAVU POLEDICE Do kraja dana i tokom noći, kao i sutra ujutru, niska oblačnost će uslovlјavati povremeno slabe padavine koje će se lediti na tlu. Za više detalјa pogledajte: Meteoalarm Upozorenje je za period od: 11:54 04.12.2026. do: 11:55 05.12.2026. Hidrološko upozorenje Na Dunavu od Bezdana do Novog Sada narednih dana vodostaji će se kretati ispod niskih plovidbenih nivoa. Za više detalja pogledajte: Prognoza voda Upozorenje je za period od: 08:24 04.12.2026. do: 08:24 08.12.2026. RHMZ Srbije 05.12.2026 Trenutno nema aktuelnog agrometeorološkog upozorenja. RHMZ Srbije 05.12.2026 Trenutno nema vanredne agrometeorološke informacije.",
           "date": null
         }
       ],
@@ -4640,19 +4590,19 @@
     {
       "id": "najave",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/upozorenja/najava.php",
-      "fetchedAt": "2026-12-04T19:15:16.531Z",
-      "lastAttemptAt": "2026-12-04T19:15:16.531Z",
+      "fetchedAt": "2026-12-05T01:55:02.146Z",
+      "lastAttemptAt": "2026-12-05T01:55:02.146Z",
       "status": "ok",
-      "issuedAt": "2026-12-04T17:30:00.000Z",
+      "issuedAt": "2026-12-04T23:00:00.000Z",
       "observedAt": null,
       "validFrom": "2026-12-03T16:11:00.000Z",
-      "validUntil": "2026-12-04T23:44:00.000Z",
+      "validUntil": "2026-12-05T05:06:00.000Z",
       "validPeriods": [
         {
           "sr": "Meteorološka najava",
           "en": "Weather advisory",
           "from": "2026-12-03T16:11:00.000Z",
-          "until": "2026-12-04T23:44:00.000Z"
+          "until": "2026-12-05T05:06:00.000Z"
         }
       ],
       "validDates": [],
@@ -4663,7 +4613,7 @@
       "text": [
         {
           "heading": "Meteorološke najave",
-          "body": "NAJAVE RHMZ Meteorološka najava PETAK, 04.12.2026. u 18:30 h Tokom večeri i noći ka suboti, kao i u subotu ujutru, slab i umeren mraz i niska oblačnost uz pojavu slabih padavina koje će se lediti na tlu uz pojavu POLEDICE. Ponegde se očekuje i magla. Najava je za period od: 17:11 03.12.2026. do: 00:44 05.12.2026. RHMZ Srbije 04.12.2026 Trenutno nema aktuelne hidrološke najave.",
+          "body": "NAJAVE RHMZ Meteorološka najava SUBOTA, 05.12.2026. u 00:00 h Tokom noći i u subotu ujutru, slab i umeren mraz i niska oblačnost uz pojavu slabih padavina koje će se lediti na tlu uz pojavu POLEDICE. Ponegde se očekuje i magla. Najava je za period od: 17:11 03.12.2026. do: 06:06 05.12.2026. RHMZ Srbije 05.12.2026 Trenutno nema aktuelne hidrološke najave.",
           "date": null
         }
       ],
@@ -4672,8 +4622,8 @@
     {
       "id": "hitna-upozorenja",
       "sourceUrl": "https://www.hidmet.gov.rs/latin/upozorenja/index1.php",
-      "fetchedAt": "2026-12-04T19:15:16.664Z",
-      "lastAttemptAt": "2026-12-04T19:15:16.664Z",
+      "fetchedAt": "2026-12-05T01:55:02.331Z",
+      "lastAttemptAt": "2026-12-05T01:55:02.331Z",
       "status": "ok",
       "issuedAt": null,
       "observedAt": null,
@@ -4686,7 +4636,7 @@
       "text": [
         {
           "heading": "Hitna upozorenja",
-          "body": "HITNO UPOZORENJE RHMZ RHMZ Srbije 04.12.2026 Trenutno nema hitnog upozorenja.",
+          "body": "HITNO UPOZORENJE RHMZ RHMZ Srbije 05.12.2026 Trenutno nema hitnog upozorenja.",
           "date": null
         }
       ],
