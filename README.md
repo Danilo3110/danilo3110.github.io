@@ -1,6 +1,6 @@
 # Danilo L. — Portfolio
 
-Personal portfolio of Danilo L., a senior front-end developer (React.js) from Serbia. This repository holds the production build of the site and is served directly by GitHub Pages.
+Personal portfolio of Danilo L., a senior front-end developer (React & Next.js) from Serbia. This repository holds the production build of the site and is served directly by GitHub Pages.
 
 **Live site:** https://danilo3110.github.io/
 
