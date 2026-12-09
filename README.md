@@ -1,10 +1,26 @@
+<div align="center">
+
+<img src="./apple-touch-icon.png" alt="DL logo" width="80" height="80">
+
 # Danilo L. — Portfolio
 
-Personal portfolio of Danilo L., a senior front-end developer (React & Next.js) from Serbia. This repository holds the production build of the site and is served directly by GitHub Pages.
+**Senior Front-End Developer · React & Next.js**
 
-**Live site:** https://danilo3110.github.io/
+Personal portfolio of Danilo L., a senior front-end developer from Serbia. Client work for government,
+EU-funded and commercial projects, side projects you can open and try, and a contact form, in English and
+Serbian.
 
-![Portfolio preview](og-image.png)
+[**Visit the site →**](https://danilo3110.github.io/)
+
+![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?logo=framer&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages&logoColor=white)
+
+</div>
+
+![Home section in the dark theme](./.github/screenshots/home-dark.png)
 
 ## Features
 
@@ -16,6 +32,16 @@ Personal portfolio of Danilo L., a senior front-end developer (React & Next.js) 
 - Small rule-based assistant that answers common questions (skills, projects, availability, contact) from the site's own content. No external AI service is called.
 - Accessibility basics: skip link, labelled navigation, a screenshot gallery that works with the keyboard (arrow keys, Esc) and `prefers-reduced-motion` support.
 - Code splitting: the Projects and Contact sections load as separate chunks.
+
+| Client work | Personal projects (dark theme) |
+|---|---|
+| ![Selected client projects with screenshots](./.github/screenshots/projects.png) | ![Personal projects built with Next.js, React and PostgreSQL](./.github/screenshots/personal-projects-dark.png) |
+| **Experience** | **Contact (dark theme)** |
+| ![Work history timeline](./.github/screenshots/experience.png) | ![Contact form and details](./.github/screenshots/contact-dark.png) |
+
+### On a phone
+
+![The portfolio on a phone: home, projects and experience](./.github/screenshots/mobile.png)
 
 ## Tech stack
 
@@ -54,7 +80,9 @@ Then open http://localhost:8080/.
 ├── manifest.webmanifest     # web app manifest
 ├── og-image.png             # social preview image
 ├── favicon.svg, apple-touch-icon.png, robots.txt
-└── .nojekyll                # tells GitHub Pages to serve files as-is
+├── .nojekyll                # tells GitHub Pages to serve files as-is
+└── .github/
+    └── screenshots/         # images used in this README
 ```
 
 ## License
