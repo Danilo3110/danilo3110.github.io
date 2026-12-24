@@ -1,0 +1,23 @@
+{
+  "name": "Danilo L. — Senior Front-End Developer",
+  "short_name": "Danilo L.",
+  "description": "Portfolio of Danilo L., senior front-end developer (React & Next.js) from Serbia.",
+  "start_url": "/",
+  "display": "minimal-ui",
+  "background_color": "#0d1319",
+  "theme_color": "#0e7c72",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
